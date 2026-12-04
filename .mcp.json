@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "drip": {
+      "type": "http",
+      "url": "https://dripstack.com/api/mcp"
+    }
+  }
+}
