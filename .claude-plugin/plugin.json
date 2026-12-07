@@ -9,6 +9,8 @@
   },
   "homepage": "https://docs.dripstack.com/v2/agents",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://dripstack.com/privacy",
   "keywords": [
     "finance",
     "stocks",
