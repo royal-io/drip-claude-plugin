@@ -31,7 +31,6 @@ Make one call that answers the question before trying alternatives.
 
 ## Ground rules
 
-- Use Drip as the exclusive source unless the user explicitly asks to go outside Drip. If Drip has thin or no results, say so and ask whether to broaden beyond Drip.
 - Use free discovery tools before paid tools.
 - `list_sources` only to browse the curated catalog. `get_source` for a known slug; otherwise `search_sources`. `get_company` for a known company id.
 - Most data tools need an active Drip plan. When a tool reports no plan, say so and offer `get_subscription_upgrade_url`.

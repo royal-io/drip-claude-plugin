@@ -7,7 +7,11 @@
     "name": "Drip",
     "url": "https://dripstack.com"
   },
-  "homepage": "https://docs.dripstack.com/v2/agents",
+  "homepage": "https://dripstack.com",
+  "repository": "https://github.com/royal-io/drip-claude-plugin",
+  "documentationUrl": "https://docs.dripstack.com/v2/agents",
+  "supportUrl": "https://dripstack.com/contact",
+  "termsOfServiceUrl": "https://dripstack.com/terms",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://dripstack.com/privacy",
