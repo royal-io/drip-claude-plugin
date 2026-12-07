@@ -1,11 +1,11 @@
 {
   "name": "drip",
   "displayName": "Drip",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Research what top investors are saying and how good they are: analyst calls on any stock, newsletter and fund track records scored against the S&P 500, 13F holdings and trades, and premium newsletter and podcast posts.",
   "author": {
-    "name": "Drip",
-    "url": "https://dripstack.com"
+    "name": "Royal Markets Inc.",
+    "url": "https://royal.io"
   },
   "homepage": "https://dripstack.com",
   "repository": "https://github.com/royal-io/drip-claude-plugin",
