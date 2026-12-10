@@ -20,6 +20,8 @@ Pick the first call by the question, and take the shortest path:
 - A writer's best or worst calls → `get_profile_calls` with `sort: excess` (return beyond the S&P 500).
 - Who is bullish or bearish on a ticker → `get_ticker_coverage` with `sentiment: [BULLISH]` or `[BEARISH]`.
 - A question with two parts (who is bullish on X, and is their record any good) → one call per part — `get_ticker_coverage`, then `get_profile` for the top analysts it names; do not stop after the first.
+- Upcoming earnings or other company events — when a company reports, what is coming up this week, what move options price for an event → `list_events` (`ticker`, `kind: [earnings]`, `from`/`to`) → `get_event` for one event's flags — not searching articles for an earnings date.
+- Macro releases — when CPI, jobs or the Fed is out, what printed, what options price, how markets reacted → `list_macro_events` (`series`, `reaction`) → `get_macro_event` — not searching articles for a release date or a number.
 - Posts about a topic or theme → `search_posts`.
 - Articles that mention a person or organization (not a ticker's calls — that is `get_ticker_coverage`) → `search_entities`.
 - Which company a ticker, domain or CIK belongs to → `search_companies`.
