@@ -1,10 +1,6 @@
 {
   "name": "drip",
-  "owner": {
-    "name": "Royal Markets Inc.",
-    "email": "support@dripstack.com",
-    "url": "https://royal.io"
-  },
+  "owner": { "name": "Drip", "email": "support@dripstack.com" },
   "metadata": {
     "description": "Drip's plugin for Claude: analyst calls, newsletter and fund track records, and premium research."
   },
